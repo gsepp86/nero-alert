@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp">
+
+        <TextView
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:background="@drawable/circle_signal"
+            android:gravity="center"
+            android:text="!"
+            android:textColor="@color/black"
+            android:textSize="56sp"
+            android:fontFamily="sans-serif-black"
+            android:includeFontPadding="false" />
+
+        <TextView
+            android:id="@+id/overlay_percent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="5%"
+            android:textColor="@color/white"
+            android:textSize="88sp"
+            android:fontFamily="sans-serif-thin"
+            android:includeFontPadding="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/overlay_title"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:letterSpacing="0.28"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center" />
+
+        <View
+            android:layout_width="56dp"
+            android:layout_height="2dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/signal" />
+
+        <TextView
+            android:id="@+id/overlay_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="@string/overlay_message"
+            android:textColor="@color/grey"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp" />
+
+        <Button
+            android:id="@+id/overlay_dismiss"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/bg_button"
+            android:text="@string/overlay_dismiss"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:letterSpacing="0.12"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+</FrameLayout>
