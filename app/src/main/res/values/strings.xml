@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeroAlert</string>
+    <string name="brand">NERO ALERT</string>
+    <string name="subtitle">Avviso batteria scarica</string>
+    <string name="level_label">Avvisa quando la batteria raggiunge</string>
+    <string name="percent_sign">%</string>
+    <string name="battery_now">Batteria attuale: %1$d%%</string>
+    <string name="status_active">Attivo. Overlay a schermo intero al %1$d%% o meno.</string>
+    <string name="status_inactive">Non attivo.</string>
+    <string name="action_enable">ATTIVA AVVISO</string>
+    <string name="action_disable">DISATTIVA AVVISO</string>
+    <string name="permission_text">Permesso \"Visualizza sopra altre app\" mancante. Tocca qui per attivarlo.</string>
+    <string name="permission_toast">Attiva il permesso \"Visualizza sopra altre app\" per NeroAlert.</string>
+    <string name="enabled_toast">Avviso attivo.</string>
+    <string name="overlay_percent">%1$d%%</string>
+    <string name="overlay_title">BATTERIA IN ESAURIMENTO</string>
+    <string name="overlay_message">Spegni il dispositivo ora.\nSoglia impostata: %1$d%%. Se la batteria si scarica del tutto, i dati non salvati vanno persi.</string>
+    <string name="overlay_dismiss">HO CAPITO</string>
+    <string name="notification_title">NeroAlert attivo</string>
+    <string name="notification_text">Soglia %1$d%% • batteria %2$d%%</string>
+    <string name="notification_text_simple">Avviso alla soglia del %1$d%%</string>
+    <string name="channel_name">Avviso batteria</string>
+    <string name="info_note">NeroAlert controlla la batteria in background. Quando raggiunge la soglia scelta, apre un avviso nero a tutto schermo. Compatibile con Android 4.4 e versioni successive.</string>
+</resources>
