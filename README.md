@@ -1,5 +1,7 @@
 # NeroAlert
 
+🇬🇧 [English version](README.en.md)
+
 Avviso batteria scarica per Android, con overlay nero a tutto schermo.
 
 ## Cosa fa
@@ -8,6 +10,11 @@ Avviso batteria scarica per Android, con overlay nero a tutto schermo.
 - Quando la batteria arriva alla soglia scelta (1% – 50%), mostra un overlay nero a tutto schermo con la scritta **SPEGNI IL DISPOSITIVO**.
 - Riparte da solo dopo un riavvio del telefono.
 - Tema scuro con accento sul nero.
+
+
+Se vuoi sostenere il mio lavoro, premi il pulsante qui sotto per donare una somma a tua scelta. Ti ringrazio se lo farai! 😉
+
+<a href="https://paypal.me/PeppeCP"><img src="https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal&style=for-the-badge" alt="Donate via PayPal" width="220"></a>
 
 ## Compatibilità
 
@@ -57,6 +64,3 @@ La GitHub Action `.github/workflows/release.yml` compila l'APK firmato e lo alle
 
 MIT.
 
-Se vuoi sostenere il mio lavoro, premi il pulsante qui sotto per donare una somma a tua scelta. Ti ringrazio se lo farai! 😉
-
-<a href="https://paypal.me/PeppeCP"><img src="https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal&style=for-the-badge" alt="Donate via PayPal" width="220"></a>
